@@ -99,7 +99,7 @@ env:
 
 ```sh
 npm run dev        # local dev server (uses .dev.vars for tokens)
-npm test           # vitest (@cloudflare/vitest-pool-workers)
+npm test           # vitest (@cloudflare/vitest-plugin)
 npm run typecheck
 npm run lint
 ```
