@@ -2,9 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "timezone": "Asia/Tokyo",
+  "schedule": ["* * * * 6"],
+  "prHourlyLimit": 0,
+  "updateNotScheduled": false,
+  "minimumReleaseAge": "7 days",
   "postUpdateOptions": ["npmDedupe"],
   "lockFileMaintenance": {
-    "enabled": true
+    "enabled": true,
+    "schedule": ["* * * * 6"]
   },
   "packageRules": [
     {
